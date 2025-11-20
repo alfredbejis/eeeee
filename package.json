@@ -1,7 +1,7 @@
 {
-  "name": "copy-of-research-visualization",
+  "name": "alpha-qubit-viz",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,18 +9,22 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "@react-three/fiber": "^9.4.0",
-    "@react-three/drei": "^10.7.7",
-    "three": "^0.181.1",
-    "framer-motion": "^12.23.24",
-    "lucide-react": "^0.553.0"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@react-three/fiber": "^8.16.8",
+    "@react-three/drei": "^9.108.0",
+    "three": "^0.166.0",
+    "framer-motion": "^11.2.10",
+    "lucide-react": "^0.394.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.3.0"
   },
   "devDependencies": {
-    "@types/node": "^22.14.0",
-    "@vitejs/plugin-react": "^5.0.0",
-    "typescript": "~5.8.2",
-    "vite": "^6.2.0"
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/three": "^0.166.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.2.2",
+    "vite": "^5.3.1"
   }
 }
